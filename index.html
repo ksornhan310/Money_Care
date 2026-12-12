@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +8,110 @@
 
     <link rel="stylesheet" href="./assets/css/main.css">
 </head>
+
 <body>
-    
+    <div class="container home">
+        <div class="tracker">
+            <header class="tracker__header">
+                <h1 class="tracker__title">Money Care</h1>
+            </header>
+
+            <div class="tracker__overview">
+                <div class="tracker__item tracker__item--no-bg">
+                    <span class="tracker__item-label tracker__item-label--lg">Your Balance</span>
+                    <span class="tracker__item-value tracker__item-value--lg">$350.00</span>
+                </div>
+                <div class="row row-cols-2 gx-2">
+                    <div class="col">
+                        <div class="tracker__item tracker__item--income">
+                            <span class="tracker__item-label">Income</span>
+                            <span class="tracker__item-value">$1000.00</span>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="tracker__item tracker__item--expenses">
+                            <span class="tracker__item-label">Expenses</span>
+                            <span class="tracker__item-value">$650.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn btn--text tracker__create">Add income</button>
+
+            <div class="tracker__transaction">
+                <div class="tracker__row">
+                    <h2 class="tracker__transaction-title">Create Transaction</h2>
+                    <a href="#!" class="tracker__transaction-link">See all</a>
+                </div>
+                <form action="" class="tracker__form">
+                    <label class="tracker__form-label">
+                        <span class="tracker__form-title">Description</span>
+                        <input type="text" placeholder="Enter description" class="tracker__form-input">
+                    </label>
+
+                    <label class="tracker__form-label">
+                        <span class="tracker__form-title">Amount</span>
+                        <input type="number" placeholder="Enter amount" class="tracker__form-input">
+                    </label>
+
+                    <div class="tracker__form-cta">
+                        <div class="row row-cols-2">
+                            <div class="col">
+                                <button type="submit"
+                                    class="btn btn--primary btn--lg tracker__form-submit">Create</button>
+                            </div>
+                            <div class="col">
+                                <button type="reset" class="btn btn--primary btn--lg tracker__form-clear">Clear</button>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <div class="tracker__history">
+                <h2 class="tracker__history-title">Transaction History</h2>
+                <form method="" class="tracker__history-form">
+                    <table class="tracker__history-list">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Description</th>
+                                <th>Amount</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2025-01-17</td>
+                                <td>Salary</td>
+                                <td class="tracker__history-amount">$100.00</td>
+                                <td>
+                                    <button type="submit" class="tracker__history-remove">&times;</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2025-01-17</td>
+                                <td>Grocery</td>
+                                <td class="tracker__history-amount">$100.00</td>
+                                <td>
+                                    <button type="submit" class="tracker__history-remove">&times;</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2025-01-17</td>
+                                <td>Rent</td>
+                                <td class="tracker__history-amount">$100.00</td>
+                                <td>
+                                    <button type="submit" class="tracker__history-remove">&times;</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </form>
+            </div>
+        </div>
+    </div>
 </body>
+
 </html>

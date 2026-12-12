@@ -1,0 +1,132 @@
+.tracker {
+    min-height: 100vh;
+    padding: 15px;
+    box-shadow: 6px 6px 60px rgba(0, 0, 0, 0.16);
+
+    &__header {
+        font-size: 4.2rem;
+        font-weight: 700;
+        color: #765ff8;
+        text-align: center;
+    }
+
+    &__overview {
+        margin-top: 10px;
+    }
+
+    &__create {
+        margin: 10px auto;
+        font-style: italic;
+    }
+
+    &__create::before {
+        content: "+";
+        display: inline-block;
+        margin-right: 5px;
+    }
+
+    // Transactions
+    &__transaction {
+        &-title {
+            font-size: 1.8rem;
+            font-weight: 600;
+        }
+    }
+
+    &__row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__form {
+        margin-top: 20px;
+
+        &-label {
+            display: flex;
+            flex-direction: column;
+
+            margin-bottom: 20px;
+        }
+
+        &-title {
+            margin-bottom: 10px;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        &-input {
+            padding: 8px 16px;
+        }
+
+        &-submit,
+        &-clear {
+            font-size: 1.5rem;
+            width: 100%;
+        }
+
+        &-clear {
+            background: #F1F0F5;
+            color: #64748B;
+        }
+    }
+
+    // History
+    .tracker__history {
+        margin-top: 20px;
+
+        &-title {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #765ff8;
+        }
+
+        &-form {
+            margin-top: 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            overflow: hidden;
+            box-shadow: 0 3px 3px rgba(0, 0, 0, 0.06);
+        }
+
+        &-list {
+            width: 100%;
+            text-align: left;
+        }
+
+        &-list thead {
+            background: #f0f4f7;
+        }
+
+        &-list th, &-list td {
+            padding: 10px;
+            font-size: 1.4rem;
+        }
+
+        &-list th {
+            font-weight: 600;
+        }
+
+        &-list td {
+            border-top: 1px solid #ccc;
+        }
+
+        &-amount {
+            color: #16A34A;
+            font-weight: 600;
+        }
+
+        &-remove {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 20px;
+            height: 20px;
+
+            color: #fff;
+            background: #f03842;
+            border-radius: 5px;
+        }
+    }
+}

@@ -56,6 +56,32 @@ table {
   border-spacing: 0;
 }
 
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.6rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+button, textarea, input {
+  font-size: inherit;
+  font-family: inherit;
+  color: inherit;
+  outline: none;
+}
+
+button {
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+
 .row > *, .container-fluid, .container {
   padding-left: calc(var(--grid-gutter-x) * 0.5);
   padding-right: calc(var(--grid-gutter-x) * 0.5);
@@ -1086,6 +1112,164 @@ table {
   .gy-xxl-5 {
     --grid-gutter-y: 90px;
   }
+}
+.tracker__item {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px 0;
+  border-radius: 6px;
+}
+.tracker__item-label, .tracker__item-value {
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #334155;
+}
+.tracker__item-label--lg, .tracker__item-value--lg {
+  font-size: 1.8rem;
+  color: #000;
+}
+.tracker__item-value--lg {
+  margin-top: 0;
+}
+.tracker__item--no-bg {
+  background: #fff;
+}
+.tracker__item--income {
+  background: #f8f8f8;
+}
+.tracker__item--expenses {
+  background: #ffedeb;
+}
+.tracker__item--income, .tracker__item--expenses {
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.16);
+}
+
+.btn {
+  display: block;
+  min-width: 90px;
+  height: 40px;
+  font-size: 1.4rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn--primary {
+  background: #7c5dff;
+  border-radius: 5px;
+}
+
+.btn--text {
+  color: #0000EE;
+}
+
+.home {
+  min-height: 100vh;
+  background: #fff;
+}
+
+.tracker {
+  min-height: 100vh;
+  padding: 15px;
+  box-shadow: 6px 6px 60px rgba(0, 0, 0, 0.16);
+}
+.tracker__header {
+  font-size: 4.2rem;
+  font-weight: 700;
+  color: #765ff8;
+  text-align: center;
+}
+.tracker__overview {
+  margin-top: 10px;
+}
+.tracker__create {
+  margin: 10px auto;
+  font-style: italic;
+}
+.tracker__create::before {
+  content: "+";
+  display: inline-block;
+  margin-right: 5px;
+}
+.tracker__transaction-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+.tracker__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.tracker__form {
+  margin-top: 20px;
+}
+.tracker__form-label {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+.tracker__form-title {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.tracker__form-input {
+  padding: 8px 16px;
+}
+.tracker__form-submit, .tracker__form-clear {
+  font-size: 1.5rem;
+  width: 100%;
+}
+.tracker__form-clear {
+  background: #F1F0F5;
+  color: #64748B;
+}
+.tracker .tracker__history {
+  margin-top: 20px;
+}
+.tracker .tracker__history-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #765ff8;
+}
+.tracker .tracker__history-form {
+  margin-top: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  overflow: hidden;
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.06);
+}
+.tracker .tracker__history-list {
+  width: 100%;
+  text-align: left;
+}
+.tracker .tracker__history-list thead {
+  background: #f0f4f7;
+}
+.tracker .tracker__history-list th, .tracker .tracker__history-list td {
+  padding: 10px;
+  font-size: 1.4rem;
+}
+.tracker .tracker__history-list th {
+  font-weight: 600;
+}
+.tracker .tracker__history-list td {
+  border-top: 1px solid #ccc;
+}
+.tracker .tracker__history-amount {
+  color: #16A34A;
+  font-weight: 600;
+}
+.tracker .tracker__history-remove {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  color: #fff;
+  background: #f03842;
+  border-radius: 5px;
 }
 
 /*# sourceMappingURL=main.css.map */
