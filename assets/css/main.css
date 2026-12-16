@@ -1272,4 +1272,180 @@ button {
   border-radius: 5px;
 }
 
+.history {
+  padding-top: 15px;
+}
+.history__back {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 10px 10px 0;
+}
+.history__back-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 5px;
+}
+.history__back-text {
+  font-size: 1.5rem;
+  color: #000;
+  font-weight: 600;
+}
+.history__heading {
+  margin-top: 20px;
+  font-size: 2.8rem;
+  font-weight: 600;
+}
+.history__year {
+  margin-top: 30px;
+}
+.history__year-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.history__year-title {
+  font-size: 2rem;
+  font-weight: 600;
+}
+.history__year-separate {
+  width: 100%;
+  height: 1px;
+  background: #ccc;
+}
+.history__week {
+  padding: 8px 12px;
+}
+.history__weeks {
+  margin-top: 10px;
+  background: #ebebeb;
+  border-radius: 15px;
+}
+.history__week-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.history__week-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+.history__week-desc {
+  margin-top: 8px;
+  font-size: 1.3rem;
+}
+.history__toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ccc;
+}
+.history__chevron {
+  width: 15px;
+  height: 15px;
+}
+.history__week-details {
+  margin-top: 10px;
+}
+.history__week-summary {
+  padding: 6px 0;
+  border-radius: 8px;
+  background: #fff;
+}
+.history__summary-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.history__summary-item--border {
+  border-left: 1px;
+  border-right: 1px;
+  border-color: #ccc;
+  border-style: solid;
+}
+.history__summary-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+}
+.history__summary-icon--income {
+  background: #16A34A;
+}
+.history__summary-icon--expense {
+  background: #f03842;
+}
+.history__summary-icon--balance {
+  background: #9a5b1a;
+}
+.history__summary-icon > img {
+  display: block;
+  width: 13px;
+  height: 13px;
+  filter: brightness(0) invert(1);
+  -webkit-filter: brightness(0) invert(1);
+}
+.history__summary-label {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.history__summary-value {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+.history__summary-value--income {
+  color: #16A34A;
+}
+.history__summary-value--expense {
+  color: #f03842;
+}
+.history__summary-value--balance {
+  color: #9a5b1a;
+}
+.history__week-content {
+  margin-top: 10px;
+}
+
+.day-group__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  background: #fff;
+  border-radius: 999px;
+}
+.day-group__heading {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.day-group__value {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #f03842;
+}
+.day-group__content {
+  padding: 6px 10px;
+}
+.day-group__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 95%;
+  padding: 10px 0;
+  margin-left: auto;
+}
+.day-group__row + .day-group__row {
+  border-top: 1px solid #ccc;
+}
+.day-group__category {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
 /*# sourceMappingURL=main.css.map */

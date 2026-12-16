@@ -1,0 +1,220 @@
+.history {
+    padding-top: 15px;
+
+    &__back {
+        display: inline-flex;
+        align-items: center;
+        padding: 10px 10px 10px 0;
+    }
+
+    &__back-icon {
+        width: 16px;
+        height: 16px;
+        margin-right: 5px;
+    }
+
+    &__back-text {
+        font-size: 1.5rem;
+        color: #000;
+        font-weight: 600;
+    }
+
+    &__heading {
+        margin-top: 20px;
+        font-size: 2.8rem;
+        font-weight: 600;
+    }
+
+    &__year {
+        margin-top: 30px;
+    }
+
+    &__year-top {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    &__year-title {
+        font-size: 2rem;
+        font-weight: 600;
+    }
+
+    &__year-separate {
+        width: 100%;
+        height: 1px;
+        background: #ccc;
+    }
+
+    &__week {
+        padding: 8px 12px;
+    }
+
+    &__weeks {
+        margin-top: 10px;
+        background: #ebebeb;
+        border-radius: 15px;
+    }
+
+    &__week-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__week-title {
+        font-size: 1.6rem;
+        font-weight: 600;
+    }
+
+    &__week-desc {
+        margin-top: 8px;
+        font-size: 1.3rem;
+    }
+
+    &__toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        background: #ccc;
+    }
+
+    &__chevron {
+        width: 15px;
+        height: 15px;
+    }
+
+    // Details
+    &__week-details {
+        margin-top: 10px;
+    }
+
+    &__week-summary {
+        padding: 6px 0;
+        border-radius: 8px;
+        background: #fff;
+    }
+    
+    &__summary-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+
+        &--border {
+            border-left: 1px;
+            border-right: 1px;
+            border-color: #ccc;
+            border-style: solid;
+        }
+    }
+
+    &__summary-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+
+        &--income {
+            background: #16A34A;
+        }
+
+        &--expense {
+            background: #f03842;
+        }
+
+        &--balance {
+            background: #9a5b1a;
+        }
+
+        &>img {
+            display: block;
+            width: 13px;
+            height: 13px;
+            // filter: brightness(0) saturate(100%) invert(100%) sepia(8%) saturate(4815%) hue-rotate(228deg) 
+            //         brightness(113%) contrast(95%);
+            filter: brightness(0) invert(1);
+            -webkit-filter: brightness(0) invert(1);
+        }
+    }
+
+    &__summary-label {
+        font-size: 1rem;
+        font-weight: 600;
+    }
+
+    &__summary-value {
+        font-size: 1.4rem;
+        font-weight: 600;
+
+        &--income {
+            color: #16A34A;
+        }
+
+        &--expense {
+            color: #f03842;
+        }
+
+        &--balance {
+            color: #9a5b1a;
+        }
+    }
+
+    &__week-content {
+        margin-top: 10px;
+    }
+}
+
+.day-group {
+    &__top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        padding: 6px 10px;
+        background: #fff;
+        border-radius: 999px;
+    }
+
+    &__heading {
+        font-size: 1.5rem;
+        font-weight: 600;
+    }
+
+    &__value {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: #f03842;
+    }
+
+    &__content {
+        padding: 6px 10px;
+    }
+
+    &__row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        max-width: 95%;
+        padding: 10px 0;
+        margin-left: auto;
+        
+        & + & {
+            border-top: 1px solid #ccc;
+        }
+    }
+
+    &__category {
+        font-size: 1.5rem;
+        font-weight: 500;
+    }
+}
